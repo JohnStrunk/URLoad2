@@ -16,6 +16,6 @@ require (
 	github.com/hashicorp/go-memdb v1.3.5 // indirect
 	github.com/hashicorp/golang-lru v0.5.4 // indirect
 	github.com/spf13/pflag v1.0.10 // indirect
-	golang.org/x/net v0.64.0
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/net v0.65.0
+	golang.org/x/sys v0.51.0 // indirect
 )
